@@ -1,0 +1,5 @@
+# Baseline config placeholder
+data:
+  train_csv: input/train.csv
+outputs:
+  out_dir: outputs
