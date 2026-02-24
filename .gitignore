@@ -1,38 +1,26 @@
-# ===== macOS Finder（系统自动生成的隐藏文件，不要上传）=====
+# macOS
 .DS_Store
-.AppleDouble
-.LSOverride
-._*
-.Spotlight-V100
-.Trashes
-.fseventsd
-.DocumentRevisions-V100
-.TemporaryItems
 
-# ===== 编辑器/IDE =====
-.vscode/
-.idea/
-
-# ===== Python / Jupyter =====
+# Python
 __pycache__/
-*.py[cod]
-*.egg-info/
-.ipynb_checkpoints/
-.env
-venv/
+*.pyc
 .venv/
+.env
+.ipynb_checkpoints/
 
-# ===== R / Matlab=====
-.Rhistory
-.RData
-.Rproj.user/
-*.asv
-*.mex*
+# Data (DO NOT COMMIT)
+input/
+data/raw/
+data/interim/
+data/processed/
 
-# ===== 日志 =====
-*.log
+# Outputs
+outputs/
+runs/
+*.parquet
+*.feather
+*.joblib
+*.pkl
 
-# ===== 数据目录（默认不上传，保留说明/占位）=====
-input/**
-!input/.gitkeep
-!input/README.md
+# IDE
+.vscode/
